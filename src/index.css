@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-neon-green: #00ff00;
+  --color-neon-cyan: #00ffff;
+  --color-neon-pink: #ff0055;
+  --color-dark-bg: #050505;
+  --color-dark-card: #0a0a0a;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-dark-bg);
+    color: var(--color-neon-green);
+    @apply font-mono select-none;
+  }
+}
+
+.neon-border-green {
+  border: 1px solid rgba(0, 255, 0, 0.2);
+  @apply rounded-xl;
+}
+
+.neon-border-green-bold {
+  border: 2px solid #00ff00;
+  @apply rounded-2xl;
+  box-shadow: 0 0 30px rgba(0, 255, 0, 0.1);
+}
+
+.text-glow-green {
+  text-shadow: 0 0 10px rgba(0, 255, 0, 0.5);
+}
+
+.text-glow-cyan {
+  text-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+}
+
+.text-glow-pink {
+  text-shadow: 0 0 10px rgba(255, 0, 85, 0.5);
+}
+
+.grid-background {
+  background-image: radial-gradient(rgba(0, 255, 0, 0.1) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
